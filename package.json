@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "concurrently": "^9.1.2",
+    "mongodb": "^6.12.0"
+  },
+  "scripts": {
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  }
+}
