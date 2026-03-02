@@ -1,3 +1,9 @@
+# XIE Technova Hackathon 2026
+This project was developed as part of the XIE Technova hackathon 2026
+# Team Members
+1.Mohammed Taha Farooqui
+2.Rohit Kumbhar
+
 # Temple & Pilgrimage Crowd Management System
 
 A MERN stack application for managing crowd flow, bookings, and emergency services at pilgrimage sites.
